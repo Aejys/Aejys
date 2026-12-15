@@ -40,6 +40,9 @@ Tools & Tech
 A Bit About Me
 
 🎮 Big e-sport fan
+
 🎬 I love movies and series, especially anything set in Tolkien's universe
+
 🏋️ I lift weights when I'm not coding
+
 🧱 I like building products that are simple, useful and good-looking
